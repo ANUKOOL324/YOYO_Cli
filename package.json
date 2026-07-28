@@ -1,0 +1,20 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "main": "yoyo.js",
+  "bin": {
+    "yoyo": "./yoyo.js"
+  },
+  "scripts": {
+    "yoyo": "node yoyo.js",
+    "start": "node yoyo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.0"
+  }
+}

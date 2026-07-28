@@ -1,0 +1,6 @@
+node_modules/
+session.json
+StorageTodos.json
+npm-debug.log*
+.DS_Store
+.env
